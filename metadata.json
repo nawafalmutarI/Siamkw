@@ -1,0 +1,6 @@
+{
+  "name": "Siam Kuwait Boutique",
+  "description": "Siamkw - A luxury Kuwaiti e-commerce boutique specializing in premium fragrances, organic Oud, and exclusive fashion accessories with integrated Apple Pay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
